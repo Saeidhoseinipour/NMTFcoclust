@@ -350,9 +350,6 @@ Please cite the following paper in your publication if you are using [**NMTFcocl
 
 
 
-2
-
-
 ## References
 
 [1] [**Wang et al**, Penalized nonnegative matrix tri-factorization for co-clustering, **Expert Systems with Applications (2017)**.](https://www.sciencedirect.com/science/article/abs/pii/S0957417417300283)
